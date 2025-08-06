@@ -1,15 +1,27 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root {
-  --background: #ffffff;
+  --background: #ECECEC;
   --foreground: #171717;
 }
 
 @theme inline {
+
+  /* Color */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary-100: #3C6448;
+  --color-primary-200: #578B50;
+
+  /* Font Family */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-Inter: "Inter", sans-serif;
+
+  /* breakpoint */
+  --breakpoint-xs: 390px
+  --breakpoint-3xl: 1920px
 }
 
 @media (prefers-color-scheme: dark) {
@@ -24,3 +36,108 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.html-feedback h1 {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.html-feedback p {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback p strong {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback ul {
+  margin-top: 1rem;
+}
+
+.html-feedback ol {
+  margin-top: 1rem;
+}
+
+.html-feedback ol p {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback ul li {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback ol li {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback ul li sub {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback ul li sup {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+.html-feedback h2 {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.html-feedback h3 {
+  color: var(--background);
+  font-family: var(--font-Inter);
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+
+
+
